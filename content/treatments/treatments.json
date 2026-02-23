@@ -1,0 +1,178 @@
+{
+  "categories": [
+    {
+      "name": "Fat Reduction",
+      "slug": "fat-reduction",
+      "treatments": [
+        {
+          "name": "Fat Freezing (Cryolipolysis 360°)",
+          "slug": "fat-freezing-cryolipolysis",
+          "primaryKeywords": ["fat freezing leeds", "cryolipolysis leeds", "non surgical fat reduction leeds"],
+          "relatedTreatmentSlugs": ["ultrasound-cavitation", "emsculpt", "aqualyx-fat-dissolving-injections", "radio-frequency-fat-melting", "360-chin-freeze"]
+        },
+        {
+          "name": "Aqualyx Fat Dissolving Injections",
+          "slug": "aqualyx-fat-dissolving-injections",
+          "primaryKeywords": ["aqualyx leeds", "fat dissolving injections leeds"],
+          "relatedTreatmentSlugs": ["lemonbottle-fat-dissolving-injections", "double-chin-reduction", "360-chin-freeze"]
+        },
+        {
+          "name": "Lemon Bottle Fat Dissolving Injections",
+          "slug": "lemonbottle-fat-dissolving-injections",
+          "primaryKeywords": ["lemon bottle leeds", "fat dissolving leeds"],
+          "relatedTreatmentSlugs": ["aqualyx-fat-dissolving-injections", "double-chin-reduction"]
+        },
+        {
+          "name": "Supersonic Cavitation",
+          "slug": "ultrasound-cavitation",
+          "primaryKeywords": ["ultrasound cavitation leeds", "cavitation leeds", "inch loss leeds"],
+          "relatedTreatmentSlugs": ["fat-freezing-cryolipolysis", "radio-frequency-fat-melting", "shockwave-lymphatic-drainage-massage"]
+        },
+        {
+          "name": "EMSculpt",
+          "slug": "emsculpt",
+          "primaryKeywords": ["emsculpt leeds", "muscle toning leeds"],
+          "relatedTreatmentSlugs": ["fat-freezing-cryolipolysis", "non-surgical-brazilian-bum-lift", "radio-frequency-tummy-tightening"]
+        },
+        {
+          "name": "Shockwave Lymphatic Drainage Massage",
+          "slug": "shockwave-lymphatic-drainage-massage",
+          "primaryKeywords": ["lymphatic drainage leeds", "shockwave therapy leeds"],
+          "relatedTreatmentSlugs": ["cellulite-reduction-treatment", "ultrasound-cavitation"]
+        },
+        {
+          "name": "Non-surgical Brazilian Bum Lift",
+          "slug": "non-surgical-brazilian-bum-lift",
+          "primaryKeywords": ["non surgical bbl leeds", "bum lift leeds"],
+          "relatedTreatmentSlugs": ["emsculpt", "cellulite-reduction-treatment", "radio-frequency-skin-tightening"]
+        },
+        {
+          "name": "360° Chin Freeze",
+          "slug": "360-chin-freeze",
+          "primaryKeywords": ["chin fat freezing leeds", "double chin freezing leeds"],
+          "relatedTreatmentSlugs": ["double-chin-reduction", "aqualyx-fat-dissolving-injections", "lemonbottle-fat-dissolving-injections"]
+        },
+        {
+          "name": "Radio Frequency Tummy Tightening",
+          "slug": "radio-frequency-tummy-tightening",
+          "primaryKeywords": ["tummy tightening leeds", "rf tummy tightening leeds"],
+          "relatedTreatmentSlugs": ["radio-frequency-skin-tightening", "radio-frequency-fat-melting", "emsculpt"]
+        },
+        {
+          "name": "Radio Frequency Fat-melting",
+          "slug": "radio-frequency-fat-melting",
+          "primaryKeywords": ["rf fat melting leeds", "radiofrequency fat reduction leeds"],
+          "relatedTreatmentSlugs": ["ultrasound-cavitation", "fat-freezing-cryolipolysis"]
+        },
+        {
+          "name": "Double Chin Reduction",
+          "slug": "double-chin-reduction",
+          "primaryKeywords": ["double chin reduction leeds", "non surgical double chin leeds"],
+          "relatedTreatmentSlugs": ["360-chin-freeze", "aqualyx-fat-dissolving-injections", "lemonbottle-fat-dissolving-injections"]
+        }
+      ]
+    },
+    {
+      "name": "Body",
+      "slug": "body",
+      "treatments": [
+        {
+          "name": "HIFU Vaginal Tightening",
+          "slug": "hifu-vaginal-tightening",
+          "primaryKeywords": ["hifu vaginal tightening leeds", "vaginal tightening leeds"],
+          "relatedTreatmentSlugs": ["hifu-facelift", "radio-frequency-skin-tightening"]
+        },
+        {
+          "name": "HIFU Facelift & Body Tightening",
+          "slug": "hifu-facelift",
+          "primaryKeywords": ["hifu leeds", "hifu skin tightening leeds", "non surgical facelift leeds"],
+          "relatedTreatmentSlugs": ["radio-frequency-skin-tightening", "morpheus8", "radio-frequency-face-lift"]
+        },
+        {
+          "name": "Microneedling",
+          "slug": "microneedling",
+          "primaryKeywords": ["microneedling leeds", "skin rejuvenation leeds"],
+          "relatedTreatmentSlugs": ["morpheus8", "hydroderma-facial", "led-light-facial-therapy"]
+        },
+        {
+          "name": "Non-Surgical Breast Lift",
+          "slug": "non-surgical-breast-lift",
+          "primaryKeywords": ["non surgical breast lift leeds", "breast tightening leeds"],
+          "relatedTreatmentSlugs": ["radio-frequency-skin-tightening", "hifu-facelift"]
+        },
+        {
+          "name": "Cellulite Reduction Treatment",
+          "slug": "cellulite-reduction-treatment",
+          "primaryKeywords": ["cellulite treatment leeds", "reduce cellulite leeds"],
+          "relatedTreatmentSlugs": ["shockwave-lymphatic-drainage-massage", "radio-frequency-skin-tightening", "non-surgical-brazilian-bum-lift"]
+        }
+      ]
+    },
+    {
+      "name": "Face",
+      "slug": "face",
+      "treatments": [
+        {
+          "name": "Morpheus8",
+          "slug": "morpheus8",
+          "primaryKeywords": ["morpheus8 leeds", "rf microneedling leeds"],
+          "relatedTreatmentSlugs": ["microneedling", "hifu-facelift", "radio-frequency-skin-tightening"]
+        },
+        {
+          "name": "Plasma Eye Lift",
+          "slug": "plasma-eye-lift",
+          "primaryKeywords": ["plasma eye lift leeds", "non surgical eyelid lift leeds"],
+          "relatedTreatmentSlugs": ["radio-frequency-face-lift", "hifu-facelift"]
+        },
+        {
+          "name": "Radio Frequency Face Lift",
+          "slug": "radio-frequency-face-lift",
+          "primaryKeywords": ["rf facelift leeds", "radiofrequency facelift leeds"],
+          "relatedTreatmentSlugs": ["hifu-facelift", "radio-frequency-skin-tightening", "morpheus8"]
+        },
+        {
+          "name": "Radio Frequency Skin Tightening",
+          "slug": "radio-frequency-skin-tightening",
+          "primaryKeywords": ["skin tightening leeds", "rf skin tightening leeds"],
+          "relatedTreatmentSlugs": ["radio-frequency-face-lift", "hifu-facelift", "non-surgical-breast-lift"]
+        },
+        {
+          "name": "HydroDerma Facial",
+          "slug": "hydroderma-facial",
+          "primaryKeywords": ["hydroderma facial leeds", "deep cleansing facial leeds"],
+          "relatedTreatmentSlugs": ["led-light-facial-therapy", "microneedling"]
+        },
+        {
+          "name": "LED Light Facial Therapy",
+          "slug": "led-light-facial-therapy",
+          "primaryKeywords": ["led light therapy leeds", "led facial leeds"],
+          "relatedTreatmentSlugs": ["led-light-therapy-for-acne", "hydroderma-facial", "microneedling"]
+        },
+        {
+          "name": "LED Light Therapy for Acne",
+          "slug": "led-light-therapy-for-acne",
+          "primaryKeywords": ["acne light therapy leeds", "led acne treatment leeds"],
+          "relatedTreatmentSlugs": ["led-light-facial-therapy", "hydroderma-facial"]
+        }
+      ]
+    },
+    {
+      "name": "Hair",
+      "slug": "hair",
+      "treatments": [
+        {
+          "name": "Laser Hair Removal",
+          "slug": "laser-hair-removal",
+          "primaryKeywords": ["laser hair removal leeds", "hair removal leeds"],
+          "relatedTreatmentSlugs": ["laser-hair-rejuvenation"]
+        },
+        {
+          "name": "Laser Hair Rejuvenation",
+          "slug": "laser-hair-rejuvenation",
+          "primaryKeywords": ["laser hair rejuvenation leeds", "hair growth treatment leeds"],
+          "relatedTreatmentSlugs": ["laser-hair-removal"]
+        }
+      ]
+    }
+  ]
+}
